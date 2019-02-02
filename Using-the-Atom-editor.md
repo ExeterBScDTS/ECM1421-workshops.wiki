@@ -13,3 +13,8 @@ If you are using a Mac, or other system with both Python 2.7 and Python 3 instal
 ```
 python3 -m pip install 'python-language-server[all]'
 ```
+
+# Running programs in the editor
+
+Follow the instructions at [script](https://atom.io/packages/script)
+

@@ -11,7 +11,7 @@ Follow the instructions at [ide-python](https://atom.io/packages/ide-python)
 If you are using a Mac, or other system with both Python 2.7 and Python 3 installed you'll need to use the ```python3``` command when installing the language server.  Once installed you'll need to change the default command to run Python in Atom to python3.
 
 ```
-python3 -m pip install 'python-language-server[all]'
+python3 -m pip install "python-language-server[all]"
 ```
 
 # Running programs in the editor
